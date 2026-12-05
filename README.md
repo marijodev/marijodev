@@ -1,16 +1,16 @@
 # marijodev
 
-## Perfiles
+## Profiles
 
 - [GitHub](https://github.com/marijodev)
 - [GitLab](https://gitlab.com/marijodev)
 
-## Productos
+## Products
 
 - [AstroKid](https://astrokid.io) — Human Development AI
-- [Ubika](https://www.ubikacr.app) — plataforma para ubicar servicios profesionales
+- [Ubika](https://www.ubikacr.app) — platform for finding professional services
 
-## Repositorios públicos
+## Public repositories
 
 ### AstroKid
 
@@ -21,7 +21,7 @@
 - [astro-kid-apk](https://gitlab.com/publico8131328/astro-kid-apk)
 - [astro-kid-apk-qa](https://gitlab.com/publico8131328/astro-kid-apk-qa)
 
-### Automatización y ejercicios
+### Automation and exercises
 
 - [taxcreditco-automation-challenge](https://github.com/marijodev/taxcreditco-automation-challenge)
 - [cucumber-math-test (GitHub)](https://github.com/marijodev/cucumber-math-test)
@@ -36,7 +36,7 @@
 - [glassfrog](https://github.com/marijodev/glassfrog)
 - [glassfrogBE](https://github.com/marijodev/glassfrogBE)
 
-### Estudio
+### Learning
 
 - [generative-ai-for-beginners (GitHub)](https://github.com/marijodev/generative-ai-for-beginners)
 - [generative-ai-for-beginners (GitLab)](https://gitlab.com/marijodev/generative-ai-for-beginners)
